@@ -1,0 +1,44 @@
+{{ form_start(form, {attr: {class: 'row g-3'}}) }}
+    <div class="col-md-6">
+        {{ form_label(form.firstName) }}
+        {{ form_widget(form.firstName, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.firstName) }}
+    </div>
+    <div class="col-md-6">
+        {{ form_label(form.lastName) }}
+        {{ form_widget(form.lastName, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.lastName) }}
+    </div>
+    <div class="col-md-6">
+        {{ form_label(form.email) }}
+        {{ form_widget(form.email, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.email) }}
+    </div>
+    <div class="col-md-6">
+        {{ form_label(form.birthDate) }}
+        {{ form_widget(form.birthDate, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.birthDate) }}
+    </div>
+    <div class="col-md-6">
+        {{ form_label(form.className) }}
+        {{ form_widget(form.className, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.className) }}
+    </div>
+    <div class="col-md-6">
+        {{ form_label(form.phone) }}
+        {{ form_widget(form.phone, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.phone) }}
+    </div>
+    <div class="col-12">
+        {{ form_label(form.address) }}
+        {{ form_widget(form.address, {attr: {class: 'form-control'}}) }}
+        {{ form_errors(form.address) }}
+    </div>
+
+    <div class="col-12 mt-4">
+        <button class="btn btn-primary" type="submit">
+            <i class="bi bi-check-circle"></i> Enregistrer
+        </button>
+        <a href="{{ path('student_index') }}" class="btn btn-outline-secondary">Annuler</a>
+    </div>
+{{ form_end(form) }}

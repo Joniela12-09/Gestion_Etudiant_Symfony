@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Ajouter un étudiant{% endblock %}
+
+{% block body %}
+    <h1><i class="bi bi-person-plus-fill"></i> Ajouter un étudiant</h1>
+
+    <div class="card shadow-sm p-4 mt-3">
+        {{ include('student/_form.html.twig') }}
+    </div>
+{% endblock %}
